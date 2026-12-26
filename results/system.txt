@@ -1,0 +1,14 @@
+OS: Windows-11-10.0.26200-SP0
+CPU: 13th Gen Intel(R) Core(TM) i7-1355U
+Physical cores: 10
+Logical cores: 12
+RAM: 7.53 GiB
+Python: 3.12.16
+NumPy: 2.5.5
+Numba: 0.68.1
+Matplotlib: 3.11.2
+Pytest: 9.2.0
+Numba threading layer: omp
+NUMBA_NUM_THREADS: 12
+Process affinity mask: 0xff0 (CPUs 4-11)
+Verified active CPU: 4
